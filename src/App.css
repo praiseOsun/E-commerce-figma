@@ -1,0 +1,137 @@
+
+ .image{
+    background-color: rgb(232, 231, 231);
+    padding-top: 45px;
+    padding: auto;
+    border-radius: 10px;
+}
+.mid-flex{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    margin-top: 0%;
+}
+.ultimate-text {
+  font-family: Arial, sans-serif;
+  font-size: 68px; 
+  font-weight: bold; 
+}
+
+.sale-text {
+    font-family: Arial, sans-serif;
+    font-size: 118px;
+    font-weight: bold;
+    color: white;
+    text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+  }
+
+  .im{
+    width: 240px;
+  }
+  .ama{
+    height: 310px;
+  }
+
+
+
+
+
+  /* .deal-img {
+  width: 50%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+ } */
+
+/* Optional: consistent card height */
+/* .card {
+  min-height: 250px;
+ } */
+
+
+ .deal-img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Only the 3rd image */
+.third-img {
+  height: 265px;              /* Reduce size */
+  object-position: center 20%; /* Focus on the person’s face/body */
+}
+
+
+
+
+
+
+.product-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: top;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+}
+
+.color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.filter-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 4px 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  color: #777;
+}
+
+.tag:hover {
+  color: #000;
+  border-color: #000;
+}
+
+.product-card h6 {
+  font-weight: 500;
+}
+
+.product-card p {
+  font-size: 13px;
+}
+
+
+
+
+
+.product-main-img {
+  overflow: hidden;
+}
+
+.product-main-img img {
+  transition: transform 0.4s ease;
+}
+
+.product-main-img:hover img {
+  transform: scale(1.2);
+}
+
+/* Arrivals section – uniform card image size */
+.arrivals-section .card-img-top {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: top;
+}
