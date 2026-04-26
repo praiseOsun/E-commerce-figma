@@ -8,8 +8,8 @@ function Ultimate() {
   return (
   <section className="container mx-auto d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
 
-  <a href="#" target="_blank" className="w-100 w-md-25">
-    <img src={img2Logo} className=" image" alt="img logo" />
+  <a href="#" target="_blank" className="w-100 w-md-25 text-center">
+    <img src={img2Logo} className="image" alt="img logo" />
   </a>
 
   <div className="mid-flex text-center">
@@ -32,7 +32,7 @@ function Ultimate() {
     </a>
   </div>
 
-  <a href="" target="_blank" rel="noreferrer" className="w-100 w-md-25">
+  <a href="" target="_blank" rel="noreferrer" className="w-100 w-md-25 text-center">
     <img src={img1Logo} className="image" alt="img logo" />
   </a>
 
